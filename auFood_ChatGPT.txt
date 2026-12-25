@@ -1,0 +1,29 @@
+1. Página simples explicando a assinatura.
+2. Botão **“montar plano do meu pet”**.
+3. Formulário com:
+   - Nome do tutor;
+   - Bairro;
+   - Tipo de pet;
+   - Peso;
+   - Idade;
+   - Marca atual de ração;
+   - Frequência de compra
+   - Gasto mensal aproximado;
+   - contato de WhatsApp.
+4. Atendimento via WhatsApp.
+5. Proposta manual de plano.
+6. Pagamento recorrente.
+7. Entrega programada.
+8. Lembrete antes da próxima entrega.
+
+**Transcrição da imagem:**
+
+Quero usar todas as opções de mercado e cloud do Lovable.
+
+Nos itens acima fala muito do fluxo do cliente, mas preciso ter também uma engrenagem no canto direito acima da tela para administrar. Quero meu dashboard e inicialmente colocar os clientes ativos na mão porque ainda não recebemos assinatura de forma digital. Ele preenche o formulário e eu recebo via e-mail um alerta de cliente novo, aí eu chamo ele pelo WhatsApp.
+
+Crie algo usando as cores salmão, rosa bebê, amarelinho e verde água. O nome da solução vai ser miauFOOD.
+
+*Observação: a primeira linha está parcialmente cortada na imagem; a transcrição preserva apenas o trecho legível.*
+
+Crie um prompt MD para que seja enviado para o Lovable.
